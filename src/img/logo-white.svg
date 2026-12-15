@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 48" fill="none">
+  <!-- Transparent background logo -->
+  <g>
+    <circle cx="24" cy="24" r="22" fill="#7df2c9"/>
+    <path d="M16.5 13.5c2.6-1.2 4.9-.3 7.5.6 2.6-.9 4.9-1.8 7.5-.6 3.3 1.6 3.9 5.6 3 9-.7 2.6-1.6 4.3-2.1 7.4-.4 2.4-.9 5.6-2.8 5.6-2 0-2.2-3.4-2.9-6-.4-1.5-1.1-2.3-2.7-2.3s-2.3.8-2.7 2.3c-.7 2.6-.9 6-2.9 6-1.9 0-2.4-3.2-2.8-5.6-.5-3.1-1.4-4.8-2.1-7.4-.9-3.4-.3-7.4 3-9Z" fill="#0a1d26"/>
+    <path d="M33 10l1.2 2.6L37 13.8l-2.8 1.2L33 17.6l-1.2-2.6-2.8-1.2 2.8-1.2L33 10Z" fill="#fff"/>
+  </g>
+  <text x="56" y="22" font-family="Bricolage Grotesque, Inter, sans-serif" font-size="17" font-weight="800" fill="#ffffff" letter-spacing="-.3">ALASKA INTERIOR</text>
+  <text x="56" y="39" font-family="Inter, sans-serif" font-size="10.5" font-weight="600" fill="#ffffff" opacity=".6" letter-spacing="3">DENTISTRY</text>
+</svg>
